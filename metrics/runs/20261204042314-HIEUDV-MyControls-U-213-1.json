@@ -1,0 +1,41 @@
+{
+    "at":  "2026-12-04T04:23:14",
+    "head":  "ddde5f377c72d58f421205cb5a785d7c0c639d5c",
+    "machine":  "HIEUDV",
+    "project":  "MyControls",
+    "task":  "U-213",
+    "run":  "1",
+    "agent":  "B",
+    "model":  "gemini-4-hydrogen-high",
+    "findings":  [
+
+                 ],
+    "status":  "SUCCESS",
+    "durationSec":  400,
+    "tokensKnown":  true,
+    "inputTokens":  151972,
+    "outputTokens":  40726,
+    "thinkingTokens":  23291,
+    "totalTokens":  192698,
+    "maxMinutes":  90,
+    "difficulty":  "M",
+    "hasOutput":  true,
+    "linesAdded":  450,
+    "linesRemoved":  50,
+    "filesChanged":  9,
+    "verifyOk":  false,
+    "verifyFails":  3,
+    "autoRetry":  true,
+    "hungBackgroundTask":  false,
+    "log":  "U-213-1.json",
+    "conversationId":  "c3f38fc7-2f7d-4311-8ab0-3ab4c5d91590",
+    "request":  "R-025",
+    "flags":  [
+
+              ],
+    "pause":  false,
+    "failureFingerprint":  null,
+    "failureFingerprints":  [
+
+                            ]
+}
