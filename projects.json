@@ -98,7 +98,7 @@
         "path":  "D:\\HIEUDV\\Win_Mac_UI",
         "stack":  "Rust, windows-rs, Direct2D",
         "build":  "cargo clippy --all-targets -- -D warnings",
-        "test":  "cargo test",
+        "test":  "powershell -NoProfile -ExecutionPolicy Bypass -File tools\test.ps1",
         "areas":  {
                       "A":  "nền tảng / hạ tầng",
                       "B":  "tính năng"
