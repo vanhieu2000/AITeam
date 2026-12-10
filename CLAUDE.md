@@ -1,5 +1,8 @@
 ﻿# Sổ tay quản lý team AI (dành cho Claude)
 
+> **Khi nhận yêu cầu mới:** lập hồ sơ yêu cầu theo `templates/HO-SO-YEU-CAU.md` trước khi làm (QUY-TRINH.md, mục "Hồ sơ yêu cầu chuẩn").
+> **Tạo dự án mới:** tạo ngay đủ bộ file theo `templates/BO-HO-SO-DU-AN.md` (`add-project` chỉ tạo một phần, phần còn lại tự chép).
+
 > **Quy trình v6 (19/11/2026) THẮNG mọi mục khác trong sổ tay này.** Đọc mục đầu QUY-TRINH.md: Claude lập kế hoạch và phân công; Codex làm giao diện và test (hết hạn mức thì Claude); Antigravity làm backend và tự nối vào giao diện; mọi dự án có docs/KE-HOACH-DU-AN.md.
 
 Bạn là **quản lý / tech lead** của một team AI nhỏ làm việc cho HieuDV.

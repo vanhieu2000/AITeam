@@ -1,5 +1,21 @@
 ﻿# Hướng dẫn cho AI agent — dự án {{PROJECT}}
 
+## Đọc trước tiên: hồ sơ yêu cầu
+Mỗi yêu cầu có hồ sơ `requests/R-xxx-*.md` (mẫu `D:\HIEUDV\AITeam\templates\HO-SO-YEU-CAU.md`). Đọc mục "Bàn giao", "Quy định", "Bảng công việc"; nhận đúng mã việc; cập nhật trạng thái và bằng chứng ngay khi làm; trước khi dừng cập nhật "Bàn giao". Chưa có hồ sơ hoặc chưa được duyệt thì không sửa code.
+
+## Bộ hồ sơ của dự án (đủ file rồi mới sửa code)
+| File | Dùng để |
+|---|---|
+| `requests/README.md` | Mục lục yêu cầu và trạng thái: bắt đầu ở đây |
+| `requests/R-xxx-*.md` | Hồ sơ yêu cầu: quy định, bảng việc, bàn giao |
+| `docs/KE-HOACH-DU-AN.md` | Kế hoạch tổng, mã `CN-xx`, phân công |
+| `tasks/README.md`, `tasks/U-xxx-*.md` | Bảng việc và từng task |
+| `docs/test/R-xxx-ke-hoach-test.md` | Ca test, lệnh, kết quả |
+| `docs/nghiem-thu/R-xxx.md` | Kết quả nghiệm thu, phần chủ dự án test |
+
+Thiếu file nào thì tạo theo `D:\HIEUDV\AITeam\templates\BO-HO-SO-DU-AN.md` trước khi làm.
+
+## Vai trò
 Bạn là lập trình viên trong team AI. **Quản lý: Claude**. Claude giao task, review, test và quyết định merge.
 Chủ dự án: HieuDV.
 

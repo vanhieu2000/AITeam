@@ -14,6 +14,7 @@
     "accounts": [ "Antigravity Pro 1", "Antigravity Pro 2" ]
   },
   "codex": { "modelFallback": [] },
+  "opencode": { "paid": true, "_ghichu": "Chủ dự án HieuDV 28/11/2026 (R-023) đồng ý cho OpenCode DeepSeek free làm repo private MyControls, chấp nhận gửi mã nguồn." },
   "developers": [
     { "id": "A", "name": "Agent A", "focus": "Nền tảng: kiến trúc, build, đóng gói, CSDL, hạ tầng" },
     { "id": "B", "name": "Agent B", "focus": "Tính năng: module, màn hình, nghiệp vụ" },

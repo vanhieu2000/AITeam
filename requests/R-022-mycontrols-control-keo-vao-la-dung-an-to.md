@@ -25,6 +25,7 @@ Mỗi file task phải có dòng `- **Yêu cầu:** R-022` để `team.ps1 reque
 | Giờ | Sự kiện | Ghi chú |
 |---|---|---|
 | 10:24 | Nhận yêu cầu (lần 3: tự làm hết, giao Antigravity) | Kế hoạch bản 2 đã gửi trước đó |
+| 11:06 | Chủ dự án duyệt mở khóa uiLocked MyControls cho Antigravity (vẫn khóa Designer.cs, resx, docs/design) | Xong thiết kế đợt A, U-143 khung + test |
 
 Sự kiện cần ghi:
 - xong phân tích / thiết kế;
@@ -35,6 +36,7 @@ Sự kiện cần ghi:
 - merge;
 - báo chủ dự án.
 
+| 14:04 27/11/2026 | Cờ tự động MyControls/U-147 lượt 2 | TN — có thể test nghiệm thu sai; Tạm dừng |
 ## 4. Đánh giá sau khi xong (Claude)
 Dán kết quả `.\team.ps1 request-report -Request R-022`, rồi điền:
 

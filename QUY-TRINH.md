@@ -1,4 +1,30 @@
-﻿# Quy trình v6 — ĐANG ÁP DỤNG CHO MỌI DỰ ÁN (chủ dự án chốt 19/11/2026, R-018)
+﻿# Hồ sơ yêu cầu chuẩn — BẮT BUỘC KHI NHẬN YÊU CẦU MỚI (chủ dự án chốt 04/12/2026, MyControls R-028)
+
+Áp dụng cho mọi dự án, mọi AI. Bổ sung cho v6; chỗ nào v6 ghi "không mở kế hoạch riêng" thì hiểu là: `docs/KE-HOACH-DU-AN.md` vẫn là kế hoạch tổng, còn mỗi yêu cầu có một hồ sơ làm việc được trỏ tới từ đó.
+
+## Trước khi sửa code
+1. **Đọc và kiểm tra hiện trạng** (tài liệu, code, chạy thử khi được). Ghi rõ điều nào đã chạy, điều nào mới đọc code.
+2. **Lập hồ sơ** `requests/R-xxx-<tên>.md` trong dự án theo mẫu `templates/HO-SO-YEU-CAU.md`: yêu cầu nguyên văn, quy định, bảng công việc, tiêu chuẩn nghiệm thu, bàn giao.
+3. **Đối chiếu hai chiều:** mỗi ý của chủ dự án có mã công việc; mỗi công việc có tiêu chí "Đạt khi" kiểm được và phạm vi file. Một AI chưa biết gì về cuộc trò chuyện đọc hồ sơ phải làm được.
+4. **Chủ dự án duyệt một lần.** Câu hỏi về chức năng, giao diện, lỗi thì tự kiểm tra và tự quyết (ghi vào mục Quyết định); chỉ hỏi quyết định sản phẩm, bảo mật, hành động không hoàn tác.
+
+## Bộ hồ sơ bắt buộc của mỗi dự án
+- **Tạo dự án mới là tạo ngay đủ bộ** theo `templates/BO-HO-SO-DU-AN.md`; dự án cũ thiếu file thì bổ sung khi nhận yêu cầu tiếp theo.
+- Mỗi yêu cầu có đủ: hồ sơ `requests/R-xxx`, task `tasks/U-xxx`, kế hoạch test `docs/test/R-xxx-ke-hoach-test.md`, bảng nghiệm thu `docs/nghiem-thu/R-xxx.md`.
+- File phải **có thật trong thư mục dự án trên máy** và nằm trong git. Mới nằm ở worktree / nhánh thì ghi rõ và báo chủ dự án.
+
+## Trong khi làm
+- Bắt đầu việc nào thì chuyển 🟡; xong thì 🔵; chỉ ghi ✅ khi có bằng chứng (lệnh đã chạy và kết quả thật). Cập nhật ngay, commit cùng code.
+- Yêu cầu bổ sung hoặc đổi ý: thêm vào hồ sơ, đối chiếu lại bảng công việc, rồi mới làm tiếp.
+- Chức năng, giao diện, độ ổn định do AI làm việc **tự nghiệm thu** và ghi vào `docs/nghiem-thu/R-xxx.md`. Chủ dự án chỉ test thực tế và đối chiếu.
+- Không ghi "đã xong" cho mục chưa kiểm; ghi "Chưa kiểm được" kèm lý do.
+
+## Trước khi dừng phiên
+Cập nhật mục "Bàn giao" của hồ sơ: đang làm gì, việc tiếp theo, nhánh, file chưa commit, lệnh build / test.
+
+---
+
+# Quy trình v6 — ĐANG ÁP DỤNG CHO MỌI DỰ ÁN (chủ dự án chốt 19/11/2026, R-018)
 
 Mục v6 này THẮNG mọi mục cũ bên dưới, kể cả v5.2 (Claude tự code giao diện) và luật chạy toàn bộ test 10 lần.
 
